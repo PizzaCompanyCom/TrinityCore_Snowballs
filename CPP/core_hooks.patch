@@ -1,0 +1,33 @@
+--- a/src/server/game/Scripting/ScriptMgr.h
++++ b/src/server/game/Scripting/ScriptMgr.h
+@@ -273,6 +273,10 @@
+         // Called on every world tick (don't execute too heavy code here).
+         virtual void OnUpdate(uint32 diff);
+ 
++        // Generic map callbacks.
++        virtual void OnAnyMapUpdate(Map* /*map*/, uint32 /*diff*/) { }
++        virtual void OnAnyMapDestroy(Map* /*map*/) { }
++
+         // Called when the world is started.
+         virtual void OnStartup();
+ 
+--- a/src/server/game/Scripting/ScriptMgr.cpp
++++ b/src/server/game/Scripting/ScriptMgr.cpp
+@@ -1621,6 +1621,8 @@
+ {
+     ASSERT(map);
+ 
++    FOREACH_SCRIPT(WorldScript)->OnAnyMapDestroy(map);
++
+     ForEachMapScript([](auto* script, auto* map) { script->OnDestroy(map); }, map);
+ }
+ 
+@@ -1645,6 +1647,8 @@
+ void ScriptMgr::OnMapUpdate(Map* map, uint32 diff)
+ {
+     ASSERT(map);
++
++    FOREACH_SCRIPT(WorldScript)->OnAnyMapUpdate(map, diff);
+ 
+     ForEachMapScript([](auto* script, auto* map, uint32 diff) { script->OnUpdate(map, diff); }, map, diff);
+ }

@@ -1,0 +1,2 @@
+# v1.0 release candidate
+Consolidated RC1 + HF04 native spell casts + HF05 destination and knockdown visual + HF06 Rev2 radius 5 + Rev4B client snowflakes. No further visual changes. Rev4B mist does not render; accepted. Server code and client MPQ copied unchanged. SQL consolidated for fresh install; not an upgrade. Merge utility new, tested offline only. Known limitations: approximate knockback, control immunity interactions and full-bag concurrency need regression; no combat log requirement; clean install and target compatibility pending.

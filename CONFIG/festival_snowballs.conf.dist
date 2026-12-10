@@ -1,0 +1,30 @@
+# RC1: isolated Test Server only; copy to worldserver.conf
+FestivalSnowballs.Diagnostics = 1
+FestivalSnowballs.EnableExperimentalThrows = 1
+FestivalSnowballs.Range = 30
+FestivalSnowballs.NormalSpeed = 30
+FestivalSnowballs.HardpackedSpeed = 40
+FestivalSnowballs.HugeSpeed = 15
+FestivalSnowballs.HugeRadius = 5
+FestivalSnowballs.KnockdownMs = 2000
+FestivalSnowballs.StunMs = 3000
+FestivalSnowballs.ImmunityTailMs = 2000
+FestivalSnowballs.SharedCooldownMs = 1000
+FestivalSnowballs.NormalCooldownMs = 1000
+FestivalSnowballs.HardpackedCooldownMs = 3000
+FestivalSnowballs.HugeCooldownMs = 5000
+FestivalSnowballs.LootMin = 3
+FestivalSnowballs.LootMax = 5
+FestivalSnowballs.HardpackedChance = 30
+FestivalSnowballs.HugeChance = 10
+FestivalSnowballs.RespawnMin = 2
+FestivalSnowballs.RespawnMax = 10
+
+# Packet-only experiments; enable on isolated Test Server only.
+FestivalSnowballs.ExperimentalVisualPackets = 0
+
+# Approximate horizontal displacement on flat ground, yards.
+FestivalSnowballs.KnockbackDistance = 10
+
+FestivalSnowballs.KnockdownPose = 0
+FestivalSnowballs.ClientCooldownPackets = 0
