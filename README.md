@@ -35,30 +35,41 @@ Add 3 new types of snowballs for gameplay
 Detailed installation and rollback instructions are available in the `DOCUMENTATION` folder.
 
 
-Item IDs
-Item ID	Item Name
-900001	Festival Snowball
-900002	Festival Hardpacked Snowball
-900003	Festival Huge Snowball
+## Item IDs
 
-Spell IDs
-Spell ID	Spell Name
-90001	Festival Snowball
-90002	Festival Hardpacked Snowball
-90003	Festival Huge Snowball
+| Item ID | Item Name |
+|---------|-----------|
+| 900001 | Festival Snowball |
+| 900002 | Festival Hardpacked Snowball |
+| 900003 | Festival Huge Snowball |
 
-GameObject IDs
-GameObject ID	GameObject Name
-900004	Festival Snow Pile
+## Spell IDs
 
-Additional Custom IDs
-ID	Type
-9000	Spell Cooldown Category
-90000	SpellVisual
-90000	SpellVisualKit
+| Spell ID | Spell Name |
+|----------|------------|
+| 90001 | Festival Snowball |
+| 90002 | Festival Hardpacked Snowball |
+| 90003 | Festival Huge Snowball |
 
-GM Commands
+## GameObject IDs
+
+| GameObject ID | GameObject Name |
+|---------------|-----------------|
+| 900004 | Festival Snow Pile |
+
+## Additional Custom IDs
+
+| ID | Type |
+|----|------|
+| 9000 | Spell Cooldown Category |
+| 90000 | SpellVisual |
+| 90000 | SpellVisualKit |
+
+## GM Commands
+
+```
 .additem 900001 20
 .additem 900002 20
 .additem 900003 20
 .gobject add 900004
+```
